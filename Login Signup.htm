@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <title>Login/Signup</title>
+</head>
+<body>
+    <script src="/functions.js">
+    </script>
+    <nav>
+        
+        <div class="navbar">
+            <div class="logo">
+                <a href="/index.html"><img src="/Img/logo.png" alt="Logo" id="logo-sp"></a> 
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="/index.html" class="nav-links">Home</a></li>
+                    <li><a href="/Rent a Car.htm" class="nav-links">Rent a Car</a></li>
+                    <li><a href="/About Us.htm" class="nav-links">About Us</a></li>
+                    <li><a href="/Contact Us.html" class="nav-links">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="button">
+                <a href="/Login Signup.htm">Login/Signup</a>
+            </div>
+        </div>
+        
+        
+    </nav>
+    <div class="container">
+        <div class="login-form-container">
+            <h2 style="font-size: 50px; text-align: center;">Login</h2>
+            <form action="">
+                <label for="email_address"><b>Email Address:</b></label>
+                <input type="email" id="email_address" name="Email Address" required class="form-box">
+
+                <label for="full_name"><b>Password:</b></label>
+                <input type="password" id="full_name" name="Full Name" required class="form-box">
+
+                <label for=""><b><u><a href="#" id="forgot-password-link" class="no-td">Forgot Password?</a></u></b></label>
+                <input type="submit" value="Log In" id="login-btn">
+            </form>
+
+            <!-- jUST FOR FORGOT PASS -->
+            <div class="modal">
+                <div class="modal-content">
+                    <span class="close-modal-btn">&times;</span>
+                    <h2>Forgot Password?</h2>
+                    <form id="email-form">
+                        <label for="reset_email"><b>Email Address:</b></label>
+                        <input type="email" id="reset_email" required>
+                        <button type="submit" class="fgt-btn">Submit</button>
+                    </form>
+                    <div class="success-message">Thanks! An email has been sent for password reset.</div>
+                </div>
+            </div>
+            <!-- eND OF FORGOT PASS -->
+            <h1 style="font-size: 50px;">Or</h1>
+
+            <div class="div-fr-btns">
+                <button class="signup-login-btn-fb"> Continue with Facebook</button><br>
+                <button class="signup-login-btn-ins"> Continue with Instagram</button>
+            </div>
+
+
+        </div>
+
+        <div class="vertical-line-len"></div>
+
+        <div class="signup-form-container">
+            <h2 style="font-size: 50px; text-align: center;">Signup</h2>
+            <form class="signup-form" action="">
+                <label for="full_name"><b>First name:</b></label>
+                <input type="text" id="full_name" name="Full Name" required class="form-box">
+
+                <label for="full_name"><b>Last name:</b></label>
+                <input type="text" id="full_name" name="Full Name" required class="form-box">
+
+                <label for="email_address"><b>Email Address:</b></label>
+                <input type="email" id="email_address" name="Email Address" required class="form-box">
+
+                <label for="full_name"><b>Create Password:</b></label>
+                <input type="password" id="create_password" name="Full Name" required class="form-box">
+
+                <label for="full_name"><b>Confirm Password:</b></label>
+                <input type="password" id="confirm_password" name="Full Name" required class="form-box">
+                <div class="password-mismatch">Passwords do not match</div>
+                <input type="submit" value="Sign Up" id="signup-btn">
+
+
+            </form>
+        </div>
+    </div>
+    <div class="popup">
+        <div class="popup-content">
+            <i class="fa fa-check-circle"></i>
+            <p>Thank you for registering at Gorkha Cars.</p>
+            <button class="close-popup-btn">Close</button>
+        </div>
+    </div>
+    <div id="spacer"></div>
+    <footer>
+        <div id="main-footer">
+            <div id="logo-slogan">
+                <img src="Img/logo-no-bg.png" alt="">
+                <h6 style="margin: -15px 0 0 0;">Best Renting Service London</h6>
+                
+    
+            </div>
+            <div class="vertical-line-footer"></div>
+            <div id="quick-links">
+                <h2>Quick Links</h2>
+                
+                    <li><a class="footer-links" href="/index.html">Home</a></li>
+                    <li><a class="footer-links" href="/Rent a Car.htm">Rent a Car</a></li>
+                    <li><a class="footer-links" href="/About Us.htm">About Us</a></li>
+                    <li><a class="footer-links" href="/Contact Us.html">Contact Us</a></li>
+                    <li><a class="footer-links" href="/Login Signup.htm">Login/Signup</a></li>
+                
+            </div>
+            <div class="vertical-line-footer"></div>
+            <div id="important-links">
+                <h2>Important Links</h2>
+                
+                    <li><a class="footer-links" href="/index.html">Terms and Conditions</a></li>
+                    <li><a class="footer-links" href="/index.html">Privacy & Policy</a></li>
+                    <li><a class="footer-links" href="/index.html">Disclaimer</a></li>
+                    <li><a class="footer-links" href="/index.html">Refund Policy</a></li>
+                    <li><a class="footer-links" href="/index.html">Under 25 Scenario</a></li>
+                
+            </div>
+            <div class="socials">
+                <H2>Follow Us on:</H2>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div id="lower-footer">
+            <h2 style="text-align: center; font-size: 15px; padding: 15px; color: white;">© Copyright All Right Reserved |  Gorkha Car Rental  |  2023</h2>
+        </div>
+    </footer>
+</body>
+</html>
